@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project brief for creating an ATS-friendly, best-in-class resume from a LinkedIn profile.">
+  <title>Best-in-Class Resume — Project Brief</title>
+  <style>
+    :root { color-scheme: light; --ink:#18213b; --muted:#5b6680; --accent:#5b4bdb; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 48px 20px;
+      display: grid; place-items: center;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(135deg, #e8eaff 0%, #f8e9f4 48%, #dff7f3 100%);
+    }
+    main {
+      width: min(900px, 100%); padding: clamp(28px, 6vw, 64px);
+      border: 1px solid rgba(255,255,255,.8); border-radius: 28px;
+      background: rgba(255,255,255,.88);
+      box-shadow: 0 24px 80px rgba(47, 53, 110, .14);
+      backdrop-filter: blur(12px);
+    }
+    h1 { margin:0; font-size:clamp(2rem, 5vw, 3.6rem); line-height:1.05; letter-spacing:-.045em; }
+    .intro { margin:18px 0 32px; max-width:62ch; color:var(--muted); font-size:1.08rem; line-height:1.7; }
+    .prompt {
+      padding: clamp(22px, 4vw, 34px); border-radius:20px;
+      background:linear-gradient(135deg, #f4f2ff, #fdf3f9 55%, #effbf8);
+      border:1px solid #e7e4fb;
+    }
+    h2 { margin:0 0 16px; font-size:1.1rem; }
+    p { line-height:1.75; }
+    .prompt-text { margin:0; white-space:pre-line; color:#27314e; font-size:1.02rem; }
+    .profile { display:inline-flex; align-items:center; gap:9px; margin-top:26px; padding:12px 16px; border-radius:12px; color:#fff; background:#5145cd; text-decoration:none; font-weight:700; overflow-wrap:anywhere; }
+    .profile:hover { background:#4035b4; }
+    footer { margin-top:28px; color:#78819a; font-size:.85rem; }
+    @media print {
+      body { padding:0; background:#fff; }
+      main { box-shadow:none; border:0; }
+      .profile { color:#18213b; background:transparent; padding-left:0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Build a Best-in-Class Resume</h1>
+    <p class="intro">A clear project brief for transforming a LinkedIn profile into a polished, ATS-friendly resume experience.</p>
+    <section class="prompt" aria-labelledby="prompt-heading">
+      <h2 id="prompt-heading">Prompt</h2>
+      <p class="prompt-text">I want to create a resume as a profile. Take the information from the LinkedIn profile below, host the result in a GitHub repository, and use an ATS-friendly format. Organize the content using the MECE principle (Mutually Exclusive, Collectively Exhaustive) and the Pyramid Principle so the most important information comes first.
+
+Remove all the eyebrows and fine lines. Use a gradient background, and create a best-in-class resume.
+
+Create an HTML page with this prompt as the content.</p>
+    </section>
+    <a class="profile" href="https://www.linkedin.com/in/sreenivas-sadhu-prabhakara-34b4923a/" target="_blank" rel="noopener noreferrer">View LinkedIn profile <span aria-hidden="true">↗</span></a>
+    <footer>Responsive HTML · Semantic structure · Print-friendly styling</footer>
+  </main>
+</body>
+</html>
